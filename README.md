@@ -42,8 +42,8 @@ DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=crm
-DB_USERNAME=root
-DB_PASSWORD=tu_contraseña
+DB_USERNAME=sail
+DB_PASSWORD=password
 ```
 
 > Si usas Laravel Sail (Docker), los valores por defecto usan `sail` como usuario y `password` como contraseña.
